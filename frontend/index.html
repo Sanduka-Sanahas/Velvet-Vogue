@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velvet Vogue — Editorial Fashion House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:opsz,wght@9..40,200;9..40,300;9..40,400;9..40,500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-text">
+        <span class="pl-letter logo-word">V</span>
+        <span class="pl-letter">E</span>
+        <span class="pl-letter">L</span>
+        <span class="pl-letter">V</span>
+        <span class="pl-letter">E</span>
+        <span class="pl-letter" style="margin-right:0.7em">T</span>
+        <span class="pl-letter">V</span>
+        <span class="pl-letter">O</span>
+        <span class="pl-letter">G</span>
+        <span class="pl-letter">U</span>
+        <span class="pl-letter">E</span>
+      </div>
+      <div class="preloader-line-wrap">
+        <div class="preloader-line"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Grain -->
+  <div class="grain"></div>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <!-- ════════ NAV ════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <button class="hamburger" id="hamburger">
+        <span></span><span></span>
+      </button>
+      <a href="#" class="nav-logo">
+        <span class="logo-word">Velvet Vogue</span>
+        <span class="logo-city">Paris · SS 2026</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fashion.html">Fashion</a></li>
+        <li><a href="index.html#story">Story</a></li>
+        <li><a href="index.html#lookbook">Lookbook</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+      <div class="nav-right">
+        <!-- <button class="theme-pill" id="themeToggle" title="Toggle theme">
+          <span class="t-sun">☀</span><span class="t-moon">◑</span>
+        </button> -->
+        <button class="cart-trigger" id="cartBtn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 01-8 0" />
+          </svg>
+          <span class="cart-badge" id="cartCount"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="m-link">Home</a>
+    <a href="fashion.html" class="m-link">Fashion</a>
+    <a href="index.html#story" class="m-link">Story</a>
+    <a href="index.html#lookbook" class="m-link">Lookbook</a>
+    <a href="admin.html" class="m-link">Admin</a>
+    <div class="m-footer">Velvet Vogue © 2026</div>
+  </div>
+
+  <!-- ════════ HERO ════════ -->
+  <section class="hero" id="home">
+    <!-- Video -->
+    <div class="hero-video-wrap">
+      <video id="heroVideo" class="hero-video" autoplay muted loop playsinline>
+        <source src="./Video1.mp4" type="video/mp4">
+      </video>
+      <div class="hero-veil"></div>
+    </div>
+
+    <!-- SVG Artistic Fallback (shows behind video) -->
+    <div class="hero-art">
+      <!-- <svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <radialGradient id="hbg" cx="65%" cy="45%" r="65%">
+            <stop offset="0%" stop-color="#38200e"/>
+            <stop offset="55%" stop-color="#160c05"/>
+            <stop offset="100%" stop-color="#030201"/>
+          </radialGradient>
+        </defs>
+        <rect width="1440" height="900" fill="url(#hbg)"/> -->
+      <!-- Geometric fashion lines -->
+      <!-- <g stroke="#c9a96e" stroke-width="0.6" opacity="0.18" fill="none">
+          <line x1="870" y1="0" x2="1440" y2="580"/>
+          <line x1="920" y1="0" x2="1440" y2="480"/>
+          <line x1="820" y1="0" x2="1380" y2="600"/>
+          <line x1="1100" y1="0" x2="1440" y2="310"/>
+          <line x1="1440" y1="200" x2="1000" y2="900"/>
+          <line x1="1440" y1="400" x2="1100" y2="900"/>
+        </g> -->
+      <!-- Figure -->
+      <!-- <g transform="translate(880, 40)" opacity="0.5">
+          <ellipse cx="260" cy="200" rx="56" ry="64" fill="#c9a96e" opacity="0.6"/>
+          <rect x="234" y="258" width="52" height="38" rx="6" fill="#c9a96e" opacity="0.5"/>
+          <path d="M155 300 Q185 290 260 294 Q335 290 365 300 L402 840 Q260 866 118 840 Z" fill="#1e1208" stroke="#c9a96e" stroke-width="1.5"/>
+          <path d="M260 294 L210 395 L184 640" stroke="#c9a96e" stroke-width="1.4" fill="none" opacity="0.55"/>
+          <path d="M260 294 L310 395 L336 640" stroke="#c9a96e" stroke-width="1.4" fill="none" opacity="0.55"/>
+          <rect x="172" y="480" width="176" height="15" rx="2" fill="#c9a96e" opacity="0.45"/>
+          <path d="M155 300 Q110 400 104 540" stroke="#c9a96e" stroke-width="30" stroke-linecap="round" fill="none" opacity="0.5"/>
+          <path d="M365 300 Q410 400 416 540" stroke="#c9a96e" stroke-width="30" stroke-linecap="round" fill="none" opacity="0.5"/>
+          <ellipse cx="260" cy="154" rx="56" ry="64" fill="#080401" opacity="0.98"/>
+          <path d="M206 156 Q192 280 205 430" stroke="#080401" stroke-width="28" fill="none"/>
+          <path d="M314 156 Q328 280 315 430" stroke="#080401" stroke-width="28" fill="none"/>
+          <rect x="232" y="840" width="38" height="55" rx="5" fill="#050301" opacity="0.92"/>
+          <rect x="282" y="840" width="38" height="55" rx="5" fill="#050301" opacity="0.92"/>
+        </g> -->
+      </svg>
+    </div>
+
+    <!-- Main Content Layout -->
+    <div class="hero-stage">
+
+      <!-- Left vertical label -->
+      <div class="hero-vert-label">
+        <span>SS 2026 — PARIS</span>
+      </div>
+
+      <!-- Giant headline -->
+      <div class="hero-headline-block">
+        <div class="hero-eyebrow">
+          <div class="eyebrow-dash"></div>
+          <span>New Collection</span>
+        </div>
+        <h1 class="hero-h1">
+          <span class="h1-row h1-row--a"><span class="h1-word">The</span></span>
+          <span class="h1-row h1-row--b">
+            <span class="h1-word" style="animation-delay:.12s">Art</span>
+            <em class="h1-italic" style="animation-delay:.22s">of</em>
+          </span>
+          <span class="h1-row h1-row--c">
+            <span class="h1-outline" style="animation-delay:.35s">Dress</span>
+          </span>
+        </h1>
+        <div class="hero-meta-row">
+          <p class="hero-meta-text">Where editorial vision meets<br>wearable luxury.</p>
+          <a href="#collection" class="hero-explore-btn">
+            <span>Explore</span>
+            <div class="hero-btn-circle">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right stats -->
+      <div class="hero-stats-col">
+        <div class="h-stat"><span class="h-stat-n">48</span><span class="h-stat-l">Pieces</span></div>
+        <div class="h-stat"><span class="h-stat-n">12</span><span class="h-stat-l">Looks</span></div>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="hero-foot">
+      <div class="hero-foot-left">
+        <span class="now-live"><span class="live-dot"></span>Campaign Film — SS 2026</span>
+      </div>
+      <div class="hero-foot-center">
+        <div class="scroll-cue">
+          <div class="scroll-mouse">
+            <div class="scroll-wheel"></div>
+          </div>
+          <span>Scroll</span>
+        </div>
+      </div>
+      <div class="hero-foot-right">
+        <button class="mute-btn" id="muteBtn" onclick="toggleMute()">
+          <svg id="muteIcon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.5">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+            <path d="M19.07 4.93a10 10 0 010 14.14M15.54 8.46a5 5 0 010 7.07" />
+          </svg>
+          <span id="muteLabel">Sound</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ STATEMENT ════════ -->
+  <section class="statement reveal" data-theme="light">
+    <div class="statement-wrap">
+      <div class="stmt-num">01</div>
+      <blockquote class="stmt-quote">
+        " Fashion is not something that exists in dresses only — <em>fashion has to do with ideas,</em> the way we live,
+        what is happening."
+      </blockquote>
+      <div class="stmt-author">— Mr.Fero</div>
+    </div>
+  </section>
+
+  <!-- ════════ TICKER ════════ -->
+  <div class="ticker modern-ticker">
+    <div class="ticker-track" id="tickerTrack">
+      <span class="t-item">FREE SHIPPING <span class="t-sep">✽</span></span>
+      <span class="t-item t-outline">SS 2026 <span class="t-sep">✽</span></span>
+      <span class="t-item">SUSTAINABLE <span class="t-sep">✽</span></span>
+      <span class="t-item t-outline">LUXURY <span class="t-sep">✽</span></span>
+      <span class="t-item">NEW ARRIVALS <span class="t-sep">✽</span></span>
+      <span class="t-item t-outline">FLORENCE <span class="t-sep">✽</span></span>
+      <span class="t-item">FREE SHIPPING <span class="t-sep">✽</span></span>
+      <span class="t-item t-outline">SS 2026 <span class="t-sep">✽</span></span>
+      <span class="t-item">SUSTAINABLE <span class="t-sep">✽</span></span>
+      <span class="t-item t-outline">LUXURY <span class="t-sep">✽</span></span>
+      <span class="t-item">NEW ARRIVALS <span class="t-sep">✽</span></span>
+      <span class="t-item t-outline">FLORENCE <span class="t-sep">✽</span></span>
+    </div>
+  </div>
+
+
+
+  <!-- ════════ FEATURE SPLIT ════════ -->
+  <section class="feature-split" id="featured" data-theme="light">
+    <div class="fsplit-image">
+      <div class="fsplit-img-inner">
+        <svg viewBox="0 0 560 780" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block">
+          <defs>
+            <linearGradient id="fsi" x1="0" y1="0" x2="0.5" y2="1">
+              <stop offset="0%" stop-color="#291806" />
+              <stop offset="100%" stop-color="#080401" />
+            </linearGradient>
+            <radialGradient id="fsi2" cx="52%" cy="32%" r="55%">
+              <stop offset="0%" stop-color="#3e2510" stop-opacity="0.85" />
+              <stop offset="100%" stop-color="#080401" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <rect width="560" height="780" fill="url(#fsi)" />
+          <rect width="560" height="780" fill="url(#fsi2)" />
+          <ellipse cx="280" cy="148" rx="50" ry="58" fill="#c9a96e" opacity="0.68" />
+          <rect x="256" y="202" width="48" height="34" rx="5" fill="#c9a96e" opacity="0.58" />
+          <path d="M162 238 Q194 229 280 234 Q366 229 398 238 L432 726 Q280 748 128 726 Z" fill="#1c1106"
+            stroke="#c9a96e" stroke-width="1.4" />
+          <path d="M280 234 L237 326 L208 572" stroke="#c9a96e" stroke-width="1.2" fill="none" opacity="0.55" />
+          <path d="M280 234 L323 326 L352 572" stroke="#c9a96e" stroke-width="1.2" fill="none" opacity="0.55" />
+          <rect x="178" y="426" width="204" height="15" rx="2" fill="#c9a96e" opacity="0.48" />
+          <rect x="269" y="418" width="22" height="31" rx="2" fill="#c9a96e" opacity="0.65" />
+          <path d="M162 238 Q118 336 112 468" stroke="#c9a96e" stroke-width="28" stroke-linecap="round" fill="none"
+            opacity="0.52" />
+          <path d="M398 238 Q442 336 448 468" stroke="#c9a96e" stroke-width="28" stroke-linecap="round" fill="none"
+            opacity="0.52" />
+          <ellipse cx="280" cy="106" rx="50" ry="58" fill="#060301" opacity="0.98" />
+          <path d="M232 108 Q220 226 232 360" stroke="#060301" stroke-width="24" fill="none" />
+          <path d="M328 108 Q340 226 328 360" stroke="#060301" stroke-width="24" fill="none" />
+          <rect x="250" y="726" width="34" height="48" rx="4" fill="#060301" opacity="0.92" />
+          <rect x="296" y="726" width="34" height="48" rx="4" fill="#060301" opacity="0.92" />
+          <text x="28" y="762" fill="#c9a96e" font-size="8" opacity="0.32" letter-spacing="3.5" font-family="serif">THE
+            TRENCH — NO. 07</text>
+          <line x1="28" y1="746" x2="128" y2="746" stroke="#c9a96e" stroke-width="0.5" opacity="0.25" />
+        </svg>
+      </div>
+      <div class="fsplit-float">
+        <span>Editor's</span>
+        <em>Choice</em>
+      </div>
+    </div>
+
+    <div class="fsplit-content">
+      <div class="fsplit-inner">
+        <div class="fsplit-issue reveal">Issue № 07 — 2026</div>
+        <h2 class="fsplit-title reveal d-1">
+          Crafted<br>for the<br><em>Discerning</em>
+        </h2>
+        <div class="fsplit-price-callout reveal d-2">
+          <span class="fpc-num">$1,290</span>
+          <span class="fpc-desc">Starting Price</span>
+        </div>
+        <p class="fsplit-body reveal d-3">
+          Every thread tells a story. Our signature overcoats are sculpted from responsibly-sourced cashmere wool,
+          tailored by master artisans in Florence. Worn once, remembered forever.
+        </p>
+        <div class="fsplit-actions reveal d-4">
+          <a href="#collection" class="btn-editorial">
+            <span>Shop the Look</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </a>
+          <a href="#story" class="btn-ghost-link">Our Craft →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ COLLECTION ════════ -->
+  <section class="collection-sec" id="collection">
+    <div class="coll-head">
+      <div class="coll-head-left reveal">
+        <div class="eyebrow-tag">SS 2026</div>
+        <h2 class="coll-title">
+          <span class="ct-top">The</span>
+          <span class="ct-mid">Collec<em>tion</em></span>
+        </h2>
+      </div>
+      <div class="coll-head-right reveal d-1">
+        <div class="filter-tabs" id="filterRow">
+          <button class="ftab active" data-filter="all">All</button>
+          <button class="ftab" data-filter="outerwear">Outerwear</button>
+          <button class="ftab" data-filter="dresses">Dresses</button>
+          <button class="ftab" data-filter="accessories">Accessories</button>
+          <button class="ftab" data-filter="tops">Tops</button>
+        </div>
+        <p class="coll-tagline">Curated pieces that speak before you do.</p>
+      </div>
+    </div>
+    <div class="product-mosaic" id="productsGrid"></div>
+  </section>
+
+  <!-- ════════ LOOKBOOK ════════ -->
+  <section class="lookbook-sec" id="lookbook" data-theme="light">
+    <div class="lb-head reveal">
+      <div>
+        <div class="eyebrow-tag">Just Dropped</div>
+        <h2 class="lb-title">New<br><em>Arrivals</em></h2>
+      </div>
+      <div class="lb-nav">
+        <button class="lb-nav-btn" id="lbLeft">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <button class="lb-nav-btn" id="lbRight">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="lb-scroll" id="lbScroll">
+      <div class="lb-track" id="hscrollTrack"></div>
+    </div>
+  </section>
+
+  <!-- ════════ STORY SPREAD ════════ -->
+  <section class="story-spread" id="story">
+    <div class="story-spread-inner">
+      <div class="story-left">
+        <div class="story-ghost">01</div>
+        <div class="story-text-block">
+          <div class="eyebrow-tag reveal">Our Ethos</div>
+          <h2 class="story-h2 reveal story-delay-1">Fashion<br>as a<br><em>Language</em></h2>
+          <p class="story-body reveal story-delay-2">
+            Velvet Vogue was born from a conviction: that clothing is not mere fabric and thread, but a vocabulary. Each
+            piece we curate speaks of intention, of restraint — the exquisite tension between the classic and
+            avant-garde.
+          </p>
+          <div class="story-metrics reveal story-delay-3">
+            <div class="s-metric">
+              <div class="s-m-val">12</div>
+              <div class="s-m-lab">Years of Craft</div>
+            </div>
+            <div class="s-metric-sep"></div>
+            <div class="s-metric">
+              <div class="s-m-val">48</div>
+              <div class="s-m-lab">Artisan Partners</div>
+            </div>
+            <div class="s-metric-sep"></div>
+            <div class="s-metric">
+              <div class="s-m-val">100%</div>
+              <div class="s-m-lab">Sustainable</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="story-right reveal">
+        <div class="collage-a">
+          <svg viewBox="0 0 380 520" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block">
+            <defs>
+              <radialGradient id="ca" cx="50%" cy="38%">
+                <stop offset="0%" stop-color="#2e1d0f" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#050301" stop-opacity="1" />
+              </radialGradient>
+            </defs>
+            <rect width="380" height="520" fill="url(#ca)" />
+            <ellipse cx="190" cy="145" rx="42" ry="48" fill="#c9a96e" opacity="0.65" />
+            <rect x="172" y="188" width="36" height="26" rx="4" fill="#c9a96e" opacity="0.55" />
+            <path d="M115 215 Q145 208 190 212 Q235 208 265 215 L290 510 Q190 525 90 510 Z" fill="#160e06"
+              stroke="#c9a96e" stroke-width="1.2" />
+            <path d="M115 215 Q86 300 80 415" stroke="#c9a96e" stroke-width="20" stroke-linecap="round" fill="none"
+              opacity="0.5" />
+            <path d="M265 215 Q294 300 300 415" stroke="#c9a96e" stroke-width="20" stroke-linecap="round" fill="none"
+              opacity="0.5" />
+            <ellipse cx="190" cy="108" rx="44" ry="50" fill="#040201" opacity="0.97" />
+            <path d="M148 110 Q138 210 148 320" stroke="#040201" stroke-width="18" fill="none" />
+            <text x="18" y="502" fill="#c9a96e" font-size="7.5" opacity="0.4" letter-spacing="3"
+              font-family="serif">CAMPAIGN I — FLORENCE</text>
+          </svg>
+        </div>
+        <div class="collage-b">
+          <svg viewBox="0 0 280 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block">
+            <defs>
+              <radialGradient id="cb" cx="50%" cy="40%">
+                <stop offset="0%" stop-color="#1a1830" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#060510" stop-opacity="1" />
+              </radialGradient>
+            </defs>
+            <rect width="280" height="380" fill="url(#cb)" />
+            <ellipse cx="140" cy="108" rx="34" ry="38" fill="#d4a5a5" opacity="0.6" />
+            <rect x="124" y="142" width="32" height="22" rx="3" fill="#d4a5a5" opacity="0.5" />
+            <path d="M82 163 Q104 157 140 160 Q176 157 198 163 L218 372 Q140 382 62 372 Z" fill="#100e1f"
+              stroke="#d4a5a5" stroke-width="1.2" />
+            <path d="M82 163 Q60 232 55 318" stroke="#d4a5a5" stroke-width="16" stroke-linecap="round" fill="none"
+              opacity="0.5" />
+            <path d="M198 163 Q220 232 225 318" stroke="#d4a5a5" stroke-width="16" stroke-linecap="round" fill="none"
+              opacity="0.5" />
+            <ellipse cx="140" cy="78" rx="36" ry="40" fill="#040309" opacity="0.97" />
+            <text x="14" y="368" fill="#d4a5a5" font-size="7.5" opacity="0.4" letter-spacing="3"
+              font-family="serif">CAMPAIGN II</text>
+          </svg>
+        </div>
+        <div class="collage-c">
+          <span class="cc-text">SS<br>2026</span>
+          <span class="cc-city">Paris</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ════════ REVIEWS ════════ -->
+  <section class="reviews-sec reveal" id="reviews" data-theme="dark">
+    <div class="rev-split-layout">
+      <!-- Left: Image Slider -->
+      <div class="rev-img-col reveal slide-right">
+        <div class="rev-img-wrap">
+          <img src="trench.png" alt="Cashmere Trench" class="rev-image active">
+          <img src="dress.png" alt="Velvet Dress" class="rev-image">
+          <img src="blazer.png" alt="Structured Blazer" class="rev-image">
+          <div class="rev-img-overlay"></div>
+        </div>
+      </div>
+      
+      <!-- Right: Typography Review -->
+      <div class="rev-text-col">
+        <div class="rev-head reveal d-1">
+          <div class="eyebrow-tag">Words of Muse</div>
+          <h2 class="rev-title"><span class="text-outline">Super</span> Model<br><em>Voices</em></h2>
+        </div>
+        
+        <div class="rev-card featured reveal d-2">
+          <div class="rev-quote-icon">"</div>
+          <p class="rev-text featured-text">
+            "The cashmere trench is an absolute masterpiece. It moves with such elegance and feels like second skin. Truly unparalleled craftsmanship."
+          </p>
+          <div class="rev-author">
+            <span class="ra-name">Eleanor Vance</span>
+            <span class="ra-city">London</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ CTA ════════ -->
+  <section class="cta-section reveal" data-theme="light">
+    <div class="cta-bg-art">
+      <svg viewBox="0 0 1440 560" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice"
+        style="width:100%;height:100%;position:absolute;inset:0">
+        <defs>
+          <radialGradient id="ctag" cx="50%" cy="50%" r="60%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+            <stop offset="100%" stop-color="#f5f0ea" stop-opacity="1" />
+          </radialGradient>
+        </defs>
+        <rect width="1440" height="560" fill="url(#ctag)" />
+        <line x1="0" y1="280" x2="440" y2="0" stroke="#c9a96e" stroke-width="0.5" opacity="0.4" />
+        <line x1="1440" y1="280" x2="1000" y2="0" stroke="#c9a96e" stroke-width="0.5" opacity="0.4" />
+        <line x1="720" y1="0" x2="720" y2="560" stroke="#c9a96e" stroke-width="0.3" opacity="0.4" />
+      </svg>
+    </div>
+    <div class="cta-content">
+      <div class="eyebrow-tag">Exclusive Access</div>
+      <h2 class="cta-title "><span class="cta-outline">Join the</span><br><em>Inner Circle</em></h2>
+      <p class="cta-sub">Be first. Dress different.</p>
+      <div class="cta-form">
+        <input type="email" placeholder="your@email.com" class="cta-input">
+        <button class="cta-btn" onclick="handleSubscribe(this)">
+          <span>Subscribe</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="5" y1="12" x2="19" y2="12" />
+            <polyline points="12 5 19 12 12 19" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ FOOTER ════════ -->
+  <footer class="site-footer">
+    <div class="f-mega-logo reveal">VELVET VOGUE</div>
+    <div class="footer-top">
+      <div class="footer-brand-large reveal">
+        <div class="f-quote-block">
+          <span class="f-q-mark">"</span>
+          <p class="f-tagline-huge">
+            Fashion is the<br>
+            <em class="f-q-highlight">armour</em><br>
+            to survive the reality<br>
+            of everyday life.
+          </p>
+        </div>
+        <div class="f-socials">
+          <a href="#" class="fsoc">Ig</a>
+          <a href="#" class="fsoc">Tw</a>
+          <a href="#" class="fsoc">Fb</a>
+          <a href="#" class="fsoc">Pt</a>
+        </div>
+      </div>
+      <div class="footer-cols">
+        <div class="f-col reveal d-1">
+          <h5>Shop</h5>
+          <ul>
+            <li><a href="#collection">New Arrivals</a></li>
+            <li><a href="#collection">Outerwear</a></li>
+            <li><a href="#collection">Dresses</a></li>
+            <li><a href="#collection">Accessories</a></li>
+            <li><a href="#collection">Sale</a></li>
+          </ul>
+        </div>
+        <div class="f-col reveal d-2">
+          <h5>Velvet Vogue</h5>
+          <ul>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="f-col reveal d-3">
+          <h5>Help</h5>
+          <ul>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Velvet Vogue. All rights reserved.</span>
+      <div class="f-legal"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a></div>
+    </div>
+  </footer>
+
+  <!-- ════════ MODAL ════════ -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-content" id="modalContent">
+      <button class="modal-close" id="modalClose">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <div class="modal-image" id="modalImage"></div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- ════════ CART ════════ -->
+  <div class="cart-overlay" id="cartOverlay">
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+    <div class="cart-sidebar">
+      <div class="cart-header">
+        <h2 class="cart-title">Your Bag</h2>
+        <button class="btn-icon" id="cartClose">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <div class="cart-empty">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 01-8 0" />
+          </svg>
+          <span>Your bag is empty</span>
+        </div>
+      </div>
+      <div class="cart-footer" id="cartFooter" style="display:none">
+        <div class="cart-subtotal"><span>Subtotal</span><strong id="cartTotal">$0</strong></div>
+        <button class="btn-checkout" onclick="checkoutOrder()">Proceed to Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
